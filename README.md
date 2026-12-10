@@ -2,9 +2,9 @@
 
 ## Author
 
-- Andrew Negrut; agn5
-- Murad Imre; mi15;
-- Michael Yu; zy53
+- Andrew Negrut
+- Murad Imre
+- Michael Yu
 
 ## Project Overview
 
